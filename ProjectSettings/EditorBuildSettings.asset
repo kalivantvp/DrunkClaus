@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main.unity
+    guid: 2a9021f1dcf40434185abfec40ebbe98
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: db18fe3ba239f1d4680ca9a7bb2fccd0, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 553b4cb7ba638504f8744171ee7715be, type: 2}
+  m_UseUCBPForAssetBundles: 0

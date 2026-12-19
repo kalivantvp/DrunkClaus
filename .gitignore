@@ -1,0 +1,60 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.gradle
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ключи bHaptics (App ID и API Key) не коммитим
+Assets/Bhaptics/SDK2/Resources/BhapticsSettings.asset
+Assets/Bhaptics/SDK2/Resources/BhapticsSettings.asset.meta
+
+# Генерируемое и временное
+/Screenshots/
+/_blender/*.png
+/_blender/*.zip
+/_blender/test.*
+/_blender/DC_*.fbx
+/Assets/Plugins/NuGet/
+/Assets/Plugins/NuGet.meta
+/Assets/XR 1*
+/Assets/XR 2*
+.vsconfig
+Assets/_Recovery/
+Assets/_Recovery.meta
+_blender/__pycache__/
+_blender/*.log
+_blender/out/
